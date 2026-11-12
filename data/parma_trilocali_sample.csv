@@ -1,0 +1,361 @@
+typology,zone,price_eur,surface_m2,price_per_m2,rooms,bathrooms,floor,elevator,condition
+Trilocale,San Leonardo,95000,100,950,3,1,R,Sì,Da ristrutturare
+Mansarda,Centro Storico,110000,53,2075,3,2,3,,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,110000,60,1833,3,1,3 - 4,,Buono / Abitabile
+Trilocale,Parma,110000,65,1692,3,1,3,,Buono / Abitabile
+Trilocale,Baganzola - Aeroporto,115000,130,885,3,1,2,,Da ristrutturare
+Trilocale,Corcagnano,118000,80,1475,3,1,3,,Buono / Abitabile
+Trilocale,San Leonardo,120000,90,1333,3,1,3,Sì,Da ristrutturare
+Trilocale,Parco Ducale - Oltretorrente,120000,70,1714,3,1,3,,Buono / Abitabile
+Trilocale,San Leonardo,120000,79,1519,3,1,1,,Buono / Abitabile
+Trilocale,Carignano,129000,55,2345,3,1,1,Sì,Buono / Abitabile
+Trilocale,Vigatto,129000,90,1433,3,1,2,Sì,Ottimo / Ristrutturato
+Trilocale,Paradigna - Centro Torri,130000,85,1529,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,130000,79,1646,3,1,2,Sì,Da ristrutturare
+Trilocale,Ospedale - Volturno,130000,71,1831,3,1,2,,Da ristrutturare
+Appartamento,San Leonardo,134000,75,1787,3,1,2,,Buono / Abitabile
+Trilocale,San Leonardo,135000,75,1800,3,1,1,,Buono / Abitabile
+Trilocale,Baganzola - Aeroporto,135000,92,1467,3,1,T,,Ottimo / Ristrutturato
+Appartamento,San Leonardo,135000,75,1800,3,1,2,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,138000,75,1840,3,1,3,,Buono / Abitabile
+Trilocale,Villetta,138000,77,1792,3,1,3,Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,139000,50,2780,3,1,4,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,139000,87,1598,3,1,5,Sì,Ottimo / Ristrutturato
+Trilocale,Baganzola - Aeroporto,139000,60,2317,3,1,R,,Buono / Abitabile
+Trilocale,San Leonardo,139000,75,1853,3,1,1,Sì,Da ristrutturare
+Trilocale,Baganzola - Aeroporto,139000,98,1418,3,1,"T, R",,Buono / Abitabile
+Trilocale,Centro Storico,140000,65,2154,3,1,4,,
+Trilocale,San Leonardo,142000,105,1352,3,1,2,,Buono / Abitabile
+Trilocale,Baganzola - Aeroporto,143000,65,2200,3,2,2,,Ottimo / Ristrutturato
+Trilocale,Parco Ducale - Oltretorrente,145000,85,1706,3,1,1,,Buono / Abitabile
+Trilocale,Montanara - Cinghio,145000,86,1686,3,1,3,,Buono / Abitabile
+Trilocale,San Leonardo,145000,52,2788,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,145000,85,1706,3,1,3,,Buono / Abitabile
+Trilocale,San Leonardo,145000,75,1933,3,1,R,,Buono / Abitabile
+Trilocale,Montanara - Cinghio,145000,80,1812,3,1,3,,Buono / Abitabile
+Trilocale,Parma,145000,50,2900,3,1,1,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,145000,70,2071,3,1,"S, R",Sì,Da ristrutturare
+Trilocale,Vicofertile,145000,95,1526,3,1,2,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,148000,94,1574,3,2,3,,Buono / Abitabile
+Trilocale,San Prospero,148000,90,1644,3,1,T,,Buono / Abitabile
+Trilocale,San Leonardo,148000,75,1973,3,1,T,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,149000,70,2129,3,1,3,,Ottimo / Ristrutturato
+Trilocale,Montanara - Cinghio,149000,72,2069,3,1,R,,Buono / Abitabile
+Trilocale,San Leonardo,150000,52,2885,3,1,5,Sì,Ottimo / Ristrutturato
+Appartamento,Pablo - Prati Bocchi,150000,75,2000,3,1,6,Sì,Buono / Abitabile
+Trilocale,San Leonardo,150000,76,1974,3,1,T,,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,150000,83,1807,3,1,R,,Buono / Abitabile
+Appartamento,San Leonardo,150000,80,1875,3,1,1,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,152000,76,2000,3,1,3,Sì,Buono / Abitabile
+Trilocale,Pablo - Prati Bocchi,153000,104,1471,3,1,5,Sì,Buono / Abitabile
+Trilocale,San Leonardo,153000,107,1430,3,1,"S, 5",Sì,Buono / Abitabile
+Trilocale,Vigatto,155000,92,1685,3,1,1,,Buono / Abitabile
+Trilocale,San Lazzaro,155000,77,2013,3,1,2,,Buono / Abitabile
+Trilocale,Baganzola - Aeroporto,155000,75,2067,3,2,2 - 3,,Buono / Abitabile
+Trilocale,San Leonardo,155000,94,1649,3,1,3,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,155000,100,1550,3,1,3,Sì,Buono / Abitabile
+Trilocale,Corcagnano,155000,83,1867,3,1,,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,156000,90,1733,3,1,3,Sì,Buono / Abitabile
+Trilocale,San Leonardo,158000,80,1975,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,158000,95,1663,3,1,R,Sì,Buono / Abitabile
+Trilocale,Pablo - Prati Bocchi,158000,79,2000,3,1,3,,Ottimo / Ristrutturato
+Trilocale,Vicofertile,158000,86,1837,3,2,2,,Buono / Abitabile
+Trilocale,San Lazzaro,159000,90,1767,3,1,1,,Da ristrutturare
+Trilocale,Pablo - Prati Bocchi,159000,90,1767,3,1,"T, 3",,Ottimo / Ristrutturato
+Trilocale,Molinetto - Spezia,159000,85,1871,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Montanara - Cinghio,159000,90,1767,3,1,2,,Buono / Abitabile
+Trilocale,San Leonardo,159000,71,2239,3,1,3,Sì,Buono / Abitabile
+Trilocale,Montanara - Cinghio,159000,80,1988,3,1,T,Sì,Ottimo / Ristrutturato
+Trilocale,Pablo - Prati Bocchi,159000,80,1988,3,1,3,,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,160000,80,2000,3,1,5,Sì,Buono / Abitabile
+Trilocale,Ospedale - Volturno,160000,62,2581,3,1,T,,Buono / Abitabile
+Trilocale,Paradigna - Centro Torri,160000,64,2500,3,1,2,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,160000,100,1600,3,1,5,Sì,Buono / Abitabile
+Trilocale,San Leonardo,160000,87,1839,3,1,3,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,160000,88,1818,3,1,"S, 3",,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,160000,93,1720,3,1,3,,Da ristrutturare
+Trilocale,San Leonardo,160000,87,1839,3,1,3,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,160000,87,1839,3,,3,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,160000,85,1882,3,1,3,,Ottimo / Ristrutturato
+Trilocale,Baganzola - Aeroporto,161000,80,2012,3,1,T,Sì,Buono / Abitabile
+Trilocale,San Leonardo,162000,101,1604,3,1,1,Sì,Buono / Abitabile
+Trilocale,Paradigna - Centro Torri,162000,85,1906,3,2,T,,Buono / Abitabile
+Trilocale,San Leonardo,164000,97,1691,3,1,3,Sì,Ottimo / Ristrutturato
+Appartamento,Paradigna - Centro Torri,165000,83,1988,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Corcagnano,165000,85,1941,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Pablo - Prati Bocchi,165000,96,1719,3,1,T,,Buono / Abitabile
+Trilocale,Baganzola - Aeroporto,165000,90,1833,3,1,2,,
+Trilocale,San Leonardo,165000,80,2062,3,1,1,,Buono / Abitabile
+Trilocale,Centro Storico,165000,78,2115,3,1,1,,
+Mansarda,San Lazzaro,165000,55,3000,3,1,3,,Buono / Abitabile
+Trilocale,San Lazzaro,165000,84,1964,3,1,R,,Buono / Abitabile
+Trilocale,Montanara - Cinghio,165000,75,2200,3,1,2,Sì,Buono / Abitabile
+Trilocale,San Lazzaro,165000,84,1964,3,1,R,Sì,Buono / Abitabile
+Trilocale,Centro Storico,165000,87,1897,3,1,2,,Buono / Abitabile
+Trilocale,San Leonardo,165000,90,1833,3,1,2,,
+Trilocale,Pablo - Prati Bocchi,166000,82,2024,3,1,5,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,167000,74,2257,3,2,5,Sì,Ottimo / Ristrutturato
+Trilocale,Montanara - Cinghio,168000,81,2074,3,1,1,,Buono / Abitabile
+Trilocale,San Leonardo,168000,79,2127,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Parco Ducale - Oltretorrente,168000,101,1663,3,1,1,Sì,Buono / Abitabile
+Trilocale,San Lazzaro,168000,85,1976,3,1,1,,Buono / Abitabile
+Trilocale,San Leonardo,169000,75,2253,3,2,3,Sì,Ottimo / Ristrutturato
+Trilocale,Parco Ducale - Oltretorrente,169000,69,2449,3,1,,,Buono / Abitabile
+Trilocale,Pablo - Prati Bocchi,169000,96,1760,3,1,R,,Da ristrutturare
+Trilocale,Ospedale - Volturno,169000,93,1817,3,1,"S, 2, 3",Sì,Da ristrutturare
+Trilocale,San Leonardo,169000,79,2139,3,1,4,Sì,Ottimo / Ristrutturato
+Trilocale,Centro Storico,169000,95,1779,3,1,1,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,169000,73,2315,3,1,3,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,169000,90,1878,3,1,2,,Buono / Abitabile
+Trilocale,San Leonardo,170000,85,2000,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,Pablo - Prati Bocchi,170000,88,1932,3,1,1,,Buono / Abitabile
+Trilocale,San Leonardo,170000,102,1667,3,1,2,,Buono / Abitabile
+Trilocale,San Leonardo,170000,90,1889,3,1,2,,Buono / Abitabile
+Trilocale,Ospedale - Volturno,171000,76,2250,3,1,3,Sì,Da ristrutturare
+Trilocale,San Leonardo,172000,78,2205,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,Pablo - Prati Bocchi,174000,92,1891,3,1,2,Sì,Buono / Abitabile
+Trilocale,San Leonardo,175000,100,1750,3,1,2,Sì,Buono / Abitabile
+Trilocale,Montanara - Cinghio,175000,85,2059,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,175000,70,2500,3,2,2,,Nuovo / In costruzione
+Trilocale,Stadio - Cittadella,175000,85,2059,3,1,1,,Buono / Abitabile
+Trilocale,Molinetto - Spezia,175000,103,1699,3,1,2,,Buono / Abitabile
+Trilocale,San Leonardo,175000,90,1944,3,,2,,Buono / Abitabile
+Trilocale,San Leonardo,175000,100,1750,3,1,R,Sì,Buono / Abitabile
+Trilocale,San Leonardo,175000,105,1667,3,1,T,,Ottimo / Ristrutturato
+Trilocale,Parco Ducale - Oltretorrente,175000,70,2500,3,1,1,Sì,Buono / Abitabile
+Trilocale,Montanara - Cinghio,175000,91,1923,3,1,R,Sì,Buono / Abitabile
+Trilocale,San Leonardo,175000,83,2108,3,1,"S, 6",Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,175000,86,2035,3,1,3,,Buono / Abitabile
+Trilocale,Pablo - Prati Bocchi,175000,90,1944,3,1,3,,Buono / Abitabile
+Trilocale,Baganzola - Aeroporto,175000,104,1683,3,1,R,,Buono / Abitabile
+Appartamento,Botteghino - Pilastrello,175000,82,2134,3,1,T,Sì,Buono / Abitabile
+Trilocale,San Leonardo,175000,125,1400,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Carignano,177000,113,1566,3,2,,,Ottimo / Ristrutturato
+Trilocale,Paradigna - Centro Torri,178000,80,2225,3,1,4,Sì,Buono / Abitabile
+Trilocale,Paradigna - Centro Torri,178000,90,1978,3,1,4,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,178000,90,1978,3,1,3,Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,178000,83,2145,3,1,4,Sì,Buono / Abitabile
+Trilocale,Montanara - Cinghio,178000,80,2225,3,1,2,Sì,Buono / Abitabile
+Trilocale,Paradigna - Centro Torri,178000,100,1780,3,2,T,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,178000,80,2225,3,1,R,,Buono / Abitabile
+Trilocale,San Leonardo,179000,120,1492,3,2,T,Sì,Nuovo / In costruzione
+Trilocale,Montanara - Cinghio,179000,87,2057,3,2,2,Sì,
+Trilocale,San Leonardo,179000,61,2934,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,Centro Storico,179000,58,3086,3,1,2,Sì,Buono / Abitabile
+Trilocale,Ospedale - Volturno,179000,99,1808,3,1,1,Sì,Buono / Abitabile
+Trilocale,San Leonardo,180000,95,1895,3,2,3,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,180000,115,1565,3,1,3,,Buono / Abitabile
+Trilocale,Paradigna - Centro Torri,180000,102,1765,3,2,4,Sì,Buono / Abitabile
+Trilocale,Ospedale - Volturno,180000,78,2308,3,1,R,,Buono / Abitabile
+Trilocale,San Lazzaro,180000,95,1895,3,1,4,Sì,Da ristrutturare
+Trilocale,Parma,180000,98,1837,3,1,2,Sì,Buono / Abitabile
+Trilocale,Centro Storico,180000,85,2118,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Montanara - Cinghio,180000,93,1935,3,1,4,,Buono / Abitabile
+Trilocale,San Lazzaro,180000,91,1978,3,2,"T, 3",Sì,Buono / Abitabile
+Trilocale,San Lazzaro,180000,95,1895,3,1,1,,Buono / Abitabile
+Trilocale,Manara - Cavagnari,180000,85,2118,3,2,"S, 1",Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,182000,87,2092,3,1,4,Sì,Buono / Abitabile
+Trilocale,Stadio - Cittadella,183000,90,2033,3,1,1,Sì,Da ristrutturare
+Trilocale,Pablo - Prati Bocchi,183000,91,2011,3,1,2,Sì,Da ristrutturare
+Trilocale,Montanara - Cinghio,185000,80,2312,3,1,R,Sì,Ottimo / Ristrutturato
+Trilocale,Villetta,185000,96,1927,3,1,5,Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,185000,69,2681,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,185000,88,2102,3,1,1,Sì,Buono / Abitabile
+Trilocale,Montanara - Cinghio,185000,90,2056,3,1,4,Sì,Da ristrutturare
+Trilocale,Pablo - Prati Bocchi,185000,92,2011,3,1,3,,Buono / Abitabile
+Trilocale,Montanara - Cinghio,185000,126,1468,3,1,"S, R",,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,185000,100,1850,3,1,2,Sì,Da ristrutturare
+Trilocale,Vicofertile,185000,74,2500,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Stadio - Cittadella,185000,70,2643,3,1,3,,Nuovo / In costruzione
+Trilocale,San Leonardo,185000,94,1968,3,1,1,Sì,Buono / Abitabile
+Trilocale,Ospedale - Volturno,185000,80,2312,3,1,2,Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,185000,85,2176,3,1,2,,Buono / Abitabile
+Trilocale,San Lazzaro,185000,80,2312,3,1,1,,Da ristrutturare
+Trilocale,Centro Storico,186000,105,1771,3,1,5,Sì,Buono / Abitabile
+Trilocale,Vigatto,186000,105,1771,3,1,1,Sì,Buono / Abitabile
+Trilocale,San Leonardo,187000,119,1571,3,1,1,Sì,Buono / Abitabile
+Trilocale,Botteghino - Pilastrello,188000,80,2350,3,1,T,,Ottimo / Ristrutturato
+Trilocale,Parco Ducale - Oltretorrente,188000,97,1938,3,1,"S, T, 2",Sì,
+Trilocale,San Lazzaro,188000,80,2350,3,1,2,,Buono / Abitabile
+Trilocale,Pablo - Prati Bocchi,189000,85,2224,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,189000,109,1734,3,1,"S, S, 1",Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,189000,90,2100,3,1,5,Sì,Buono / Abitabile
+Trilocale,Pablo - Prati Bocchi,189000,100,1890,3,1,2,Sì,Buono / Abitabile
+Trilocale,San Leonardo,189000,81,2333,3,1,3,Sì,Buono / Abitabile
+Trilocale,Vigatto,189000,79,2392,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,189000,76,2487,3,1,3,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,190000,70,2714,3,2,1,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,190000,76,2500,3,1,2,,Buono / Abitabile
+Trilocale,Botteghino - Pilastrello,190000,90,2111,3,1,1,,Ottimo / Ristrutturato
+Trilocale,Paradigna - Centro Torri,190000,94,2021,3,2,2,Sì,Buono / Abitabile
+Trilocale,Paradigna - Centro Torri,190000,82,2317,3,1,3,Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,190000,93,2043,3,1,"S, 3",Sì,Buono / Abitabile
+Trilocale,Ospedale - Volturno,190000,90,2111,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,190000,75,2533,3,1,R,,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,190000,60,3167,3,1,1,Sì,Ottimo / Ristrutturato
+Trilocale,Pablo - Prati Bocchi,190000,108,1759,3,1,3,Sì,Buono / Abitabile
+Trilocale,Centro Storico,193000,96,2010,3,1,5,Sì,Ottimo / Ristrutturato
+Appartamento,Pablo - Prati Bocchi,195000,118,1653,3,1,3,,Buono / Abitabile
+Trilocale,San Lazzaro,195000,95,2053,3,1,3,,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,195000,95,2053,3,1,R,Sì,Buono / Abitabile
+Trilocale,San Leonardo,195000,80,2438,3,2,,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,195000,70,2786,3,2,3,Sì,Ottimo / Ristrutturato
+Trilocale,Parco Ducale - Oltretorrente,195000,90,2167,3,1,3,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,195000,60,3250,3,1,2,,
+Trilocale,Montanara - Cinghio,195000,114,1711,3,2,"S, R",Sì,Buono / Abitabile
+Trilocale,San Leonardo,195000,110,1773,3,1,1,Sì,Buono / Abitabile
+Appartamento,Centro Storico,195000,68,2868,3,2,1,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,195000,68,2868,3,1,3,,Ottimo / Ristrutturato
+Trilocale,Parco Ducale - Oltretorrente,195000,92,2120,3,1,2,,Ottimo / Ristrutturato
+Trilocale,San Pancrazio,197000,80,2462,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,198000,100,1980,3,1,3,,Buono / Abitabile
+Trilocale,Ospedale - Volturno,198000,79,2506,3,1,2,Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,198000,92,2152,3,1,2,Sì,Buono / Abitabile
+Trilocale,Botteghino - Pilastrello,198000,80,2475,3,1,T,,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,198000,102,1941,3,1,2,Sì,Buono / Abitabile
+Trilocale,Ospedale - Volturno,198000,85,2329,3,1,1,,
+Trilocale,Stadio - Cittadella,198000,80,2475,3,1,3,,Ottimo / Ristrutturato
+Trilocale,Stadio - Cittadella,198000,106,1868,3,1,"S, 3, 4",Sì,Buono / Abitabile
+Trilocale,San Leonardo,198000,92,2152,3,1,3,,Buono / Abitabile
+Trilocale,Paradigna - Centro Torri,199000,107,1860,3,1,"S, 9",Sì,Buono / Abitabile
+Trilocale,Montanara - Cinghio,199000,90,2211,3,1,2,,Buono / Abitabile
+Trilocale,Botteghino - Pilastrello,199000,105,1895,3,2,1,,Nuovo / In costruzione
+Trilocale,San Lazzaro,199000,79,2519,3,1,1,Sì,Nuovo / In costruzione
+Attico,San Leonardo,199000,101,1970,3,1,4,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,199000,98,2031,3,2,R,,Buono / Abitabile
+Trilocale,Manara - Cavagnari,199000,90,2211,3,1,2,Sì,Buono / Abitabile
+Trilocale,Centro Storico,199000,83,2398,3,2,T,,Buono / Abitabile
+Trilocale,Baganzola - Aeroporto,199000,92,2163,3,1,1,Sì,Buono / Abitabile
+Trilocale,Montanara - Cinghio,199000,85,2341,3,1,T,Sì,
+Trilocale,San Leonardo,200000,58,3448,3,1,T,Sì,Nuovo / In costruzione
+Loft,Vigatto,200000,60,3333,3,1,T,,Nuovo / In costruzione
+Trilocale,Ospedale - Volturno,200000,100,2000,3,1,5,Sì,Buono / Abitabile
+Trilocale,Ospedale - Volturno,200000,86,2326,3,1,"S, 2",Sì,Buono / Abitabile
+Trilocale,San Lazzaro,205000,90,2278,3,1,5,Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,205000,84,2440,3,1,3,Sì,Buono / Abitabile
+Trilocale,Centro Storico,205000,95,2158,3,1,1,Sì,Ottimo / Ristrutturato
+Trilocale,Centro Storico,208000,65,3200,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,210000,88,2386,3,1,2,Sì,Buono / Abitabile
+Trilocale,Montanara - Cinghio,210000,80,2625,3,1,R,Sì,Ottimo / Ristrutturato
+Trilocale,Botteghino - Pilastrello,210000,108,1944,3,2,2,Sì,Buono / Abitabile
+Trilocale,Villetta,210000,119,1765,3,1,"S, T, 1",Sì,Buono / Abitabile
+Trilocale,San Lazzaro,210000,95,2211,3,1,4,Sì,Buono / Abitabile
+Trilocale,Stadio - Cittadella,210000,95,2211,3,1,2,,Buono / Abitabile
+Trilocale,Ospedale - Volturno,210000,99,2121,3,1,"S, T, R, 5",,Ottimo / Ristrutturato
+Trilocale,Centro Storico,210000,112,1875,3,1,3,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,210000,77,2727,3,2,2,,Ottimo / Ristrutturato
+Trilocale,Botteghino - Pilastrello,210000,118,1780,3,2,R,,Buono / Abitabile
+Appartamento,Centro Storico,210000,82,2561,3,1,1,,Ottimo / Ristrutturato
+Trilocale,Centro Storico,210000,69,3043,3,1,R,,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,210000,85,2471,3,2,3,Sì,Ottimo / Ristrutturato
+Trilocale,Botteghino - Pilastrello,210000,90,2333,3,2,1,,Buono / Abitabile
+Trilocale,Centro Storico,212000,80,2650,3,1,1,,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,214000,85,2518,3,1,T,,Ottimo / Ristrutturato
+Appartamento,Centro Storico,214000,93,2301,3,1,4,Sì,Buono / Abitabile
+Trilocale,Centro Storico,214000,93,2301,3,1,4,Sì,Buono / Abitabile
+Trilocale,Centro Storico,214000,93,2301,3,1,4,Sì,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,214000,85,2518,3,1,T,,Ottimo / Ristrutturato
+Appartamento,Parco Ducale - Oltretorrente,214000,119,1798,3,1,4,Sì,Da ristrutturare
+Trilocale,Ospedale - Volturno,215000,107,2009,3,1,"S, R",,Buono / Abitabile
+Trilocale,San Leonardo,215000,85,2529,3,1,3,Sì,Buono / Abitabile
+Trilocale,Stadio - Cittadella,215000,97,2216,3,1,"S, R",,Ottimo / Ristrutturato
+Trilocale,San Leonardo,215000,103,2087,3,1,4,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,215000,70,3071,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Stadio - Cittadella,215000,72,2986,3,1,R,Sì,Ottimo / Ristrutturato
+Trilocale,San Pancrazio,215000,90,2389,3,1,1,Sì,Ottimo / Ristrutturato
+Trilocale,Eurosia – Santa Margherita,218000,65,3354,3,1,T,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,218000,92,2370,3,2,"S, 3",Sì,Ottimo / Ristrutturato
+Trilocale,Montanara - Cinghio,218000,113,1929,3,1,T,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,218000,95,2295,3,1,R,,Nuovo / In costruzione
+Trilocale,Stadio - Cittadella,219000,75,2920,3,1,R,Sì,Buono / Abitabile
+Trilocale,Paradigna - Centro Torri,219000,102,2147,3,1,1,,Buono / Abitabile
+Trilocale,Centro Storico,219000,82,2671,3,1,1,,Da ristrutturare
+Trilocale,Vicofertile,219000,95,2305,3,1,R,,Buono / Abitabile
+Trilocale,Vigatto,219000,92,2380,3,2,"S, 3",Sì,Ottimo / Ristrutturato
+Trilocale,Pablo - Prati Bocchi,219000,118,1856,3,1,3,Sì,Buono / Abitabile
+Trilocale,San Leonardo,220000,120,1833,3,2,3,Sì,Nuovo / In costruzione
+Appartamento,Parco Ducale - Oltretorrente,220000,85,2588,3,1,3,,Ottimo / Ristrutturato
+Trilocale,Baganzola - Aeroporto,220000,108,2037,3,1,"S, 2",,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,220000,95,2316,3,1,T,,Buono / Abitabile
+Trilocale,Ospedale - Volturno,220000,88,2500,3,1,S - T,Sì,Buono / Abitabile
+Trilocale,Centro Storico,220000,75,2933,3,1,2,,Da ristrutturare
+Trilocale,Paradigna - Centro Torri,220000,83,2651,3,1,2,,Nuovo / In costruzione
+Attico,San Leonardo,220000,120,1833,3,1,6,Sì,Buono / Abitabile
+Trilocale,Centro Storico,220000,69,3188,3,1,1,,Buono / Abitabile
+Trilocale,Ospedale - Volturno,222000,96,2312,3,1,"S, T, R",,Ottimo / Ristrutturato
+Trilocale,San Leonardo,225000,85,2647,3,2,3,Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,225000,90,2500,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Parco Ducale - Oltretorrente,225000,107,2103,3,1,5,Sì,Buono / Abitabile
+Trilocale,Centro Storico,225000,105,2143,3,3,1,Sì,Ottimo / Ristrutturato
+Trilocale,Baganzola - Aeroporto,225000,110,2045,3,1,"S, 1",,Ottimo / Ristrutturato
+Trilocale,Centro Storico,225000,107,2103,3,2,2,Sì,Buono / Abitabile
+Trilocale,San Prospero,225000,70,3214,3,1,1,,Nuovo / In costruzione
+Trilocale,San Prospero,225000,70,3214,3,1,1,,Nuovo / In costruzione
+Trilocale,Centro Storico,225000,116,1940,3,2,"S2, S, 2",Sì,Buono / Abitabile
+Trilocale,Ospedale - Volturno,225000,90,2500,3,2,R,Sì,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,225000,89,2528,3,1,T,Sì,Buono / Abitabile
+Trilocale,Campus - Gaione,229000,105,2181,3,2,2,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,229000,102,2245,3,2,R,Sì,Buono / Abitabile
+Trilocale,Centro Storico,230000,70,3286,3,1,1,,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,230000,80,2875,3,1,3,,Buono / Abitabile
+Appartamento,Pablo - Prati Bocchi,230000,95,2421,3,2,1,,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,230000,118,1949,3,1,"S, 1",Sì,Buono / Abitabile
+Trilocale,San Leonardo,230000,101,2277,3,1,3 - 4,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,230000,100,2300,3,1,2,Sì,Buono / Abitabile
+Trilocale,Centro Storico,230000,75,3067,3,1,1,,Buono / Abitabile
+Trilocale,Ospedale - Volturno,230000,90,2556,3,1,R,Sì,Buono / Abitabile
+Trilocale,Parco Ducale - Oltretorrente,230000,80,2875,3,1,5,Sì,Ottimo / Ristrutturato
+Trilocale,Centro Storico,230000,135,1704,3,2,4,Sì,Buono / Abitabile
+Trilocale,San Lazzaro,230000,95,2421,3,1,1,,Ottimo / Ristrutturato
+Trilocale,Parco Ducale - Oltretorrente,232000,120,1933,3,2,3,,Ottimo / Ristrutturato
+Appartamento,Ospedale - Volturno,233000,70,3329,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Paradigna - Centro Torri,233000,95,2453,3,1,2,,Buono / Abitabile
+Trilocale,Centro Storico,235000,106,2217,3,,5,Sì,Da ristrutturare
+Trilocale,Pablo - Prati Bocchi,235000,97,2423,3,1,1,Sì,Ottimo / Ristrutturato
+Appartamento,Paradigna - Centro Torri,235000,85,2765,3,1,1,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,235000,99,2374,3,2,4,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,235000,92,2554,3,1,2,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,235000,108,2176,3,1,"S, 4",Sì,Buono / Abitabile
+Trilocale,San Lazzaro,235000,92,2554,3,1,R,Sì,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,238000,93,2559,3,1,3,Sì,Ottimo / Ristrutturato
+Appartamento,San Prospero,238000,86,2767,3,1,1,,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,239000,77,3104,3,1,2,,Nuovo / In costruzione
+Trilocale,Stadio - Cittadella,239000,80,2988,3,1,R,,Ottimo / Ristrutturato
+Trilocale,Stadio - Cittadella,239000,85,2812,3,1,1,,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,239000,98,2439,3,2,3,Sì,Buono / Abitabile
+Trilocale,Stadio - Cittadella,239000,81,2951,3,1,R,,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,240000,125,1920,3,1,3,Sì,Buono / Abitabile
+Trilocale,Centro Storico,240000,60,4000,3,1,1,,Ottimo / Ristrutturato
+Trilocale,Vigatto,240000,115,2087,3,2,"T, 2",Sì,Ottimo / Ristrutturato
+Trilocale,Centro Storico,240000,60,4000,3,1,1,,Ottimo / Ristrutturato
+Trilocale,Vigatto,240000,115,2087,3,2,2,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,240000,100,2400,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,Centro Storico,240000,90,2667,3,1,R,,Buono / Abitabile
+Trilocale,Ospedale - Volturno,240000,129,1860,3,1,"S, 3",Sì,Buono / Abitabile
+Trilocale,San Lazzaro,242000,90,2689,3,2,3,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,243600,99,2461,3,2,2,,Ottimo / Ristrutturato
+Trilocale,San Leonardo,243600,99,2461,3,2,2,,Ottimo / Ristrutturato
+Trilocale,Botteghino - Pilastrello,245000,112,2188,3,2,2,Sì,Ottimo / Ristrutturato
+Trilocale,Corcagnano,245000,104,2356,3,,"S, T, 1",Sì,Buono / Abitabile
+Trilocale,Stadio - Cittadella,245000,98,2500,3,1,1,Sì,Buono / Abitabile
+Trilocale,Manara - Cavagnari,245000,71,3451,3,1,2,Sì,Nuovo / In costruzione
+Trilocale,Ospedale - Volturno,245000,99,2475,3,1,2,Sì,Buono / Abitabile
+Trilocale,San Leonardo,245000,116,2112,3,2,1,Sì,Ottimo / Ristrutturato
+Trilocale,Pablo - Prati Bocchi,245000,119,2059,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,Pablo - Prati Bocchi,245000,95,2579,3,2,1,,Ottimo / Ristrutturato
+Trilocale,Villetta,245000,100,2450,3,2,4,Sì,Ottimo / Ristrutturato
+Trilocale,San Lazzaro,245000,94,2606,3,1,"2, 5",,Ottimo / Ristrutturato
+Trilocale,Stadio - Cittadella,248000,72,3444,3,1,2,,Buono / Abitabile
+Trilocale,Stadio - Cittadella,248000,75,3307,3,1,2,,Buono / Abitabile
+Trilocale,San Lazzaro,249000,102,2441,3,1,2,Sì,Buono / Abitabile
+Trilocale,San Leonardo,249000,75,3320,3,1,5,,Nuovo / In costruzione
+Trilocale,Vicofertile,249999,95,2632,3,1,2,Sì,Ottimo / Ristrutturato
+Trilocale,Botteghino - Pilastrello,250000,115,2174,3,2,T,Sì,Ottimo / Ristrutturato
+Trilocale,Pablo - Prati Bocchi,250000,90,2778,3,2,T,,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,250000,89,2809,3,1,3,Sì,Ottimo / Ristrutturato
+Trilocale,San Leonardo,250000,89,2809,3,2,5,Sì,Ottimo / Ristrutturato
+Appartamento,Villetta,250000,90,2778,3,1,2,,Ottimo / Ristrutturato
+Trilocale,Ospedale - Volturno,250000,89,2809,3,2,3,Sì,Ottimo / Ristrutturato
+Trilocale,San Prospero,250000,106,2358,3,2,"T, 1",,Buono / Abitabile
+Trilocale,Centro Storico,250000,100,2500,3,1,T,,Ottimo / Ristrutturato
+Trilocale,Corcagnano,250000,90,2778,3,1,1,,Buono / Abitabile
