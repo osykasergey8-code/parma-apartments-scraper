@@ -58,8 +58,9 @@ city zone is kept. The full table was delivered privately to the client.
 
 ## Notes
 
-- Built for a one-off market research request. Check the website's terms of use
-  before running it, keep the request rate low, and do not republish listing content.
+- Built for a one-off market research request. The site's terms of use may restrict
+  automated collection: check them before running it, keep the request rate low,
+  and do not republish listing content.
 - Floor codes follow the portal: `T` ground floor, `R` raised ground floor,
   `S` basement level, numbers are upper floors.
 
