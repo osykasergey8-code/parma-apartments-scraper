@@ -68,4 +68,4 @@ city zone is kept. The full table was delivered privately to the client.
 
 Sergey Osyka – data extraction and web scraping.
 
-Hire me on Upwork: [Python Web Scraping | Google Maps Leads & Price Monitoring](https://www.upwork.com/freelancers/~01cb8a46a01133c6f8)
+Hire me on [Malt](https://www.malt.com/profile/sergeyosyka).
